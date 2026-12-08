@@ -3,9 +3,10 @@
 **English** · [Русский](README.ru.md)
 
 A draggable companion that lives inside the DeepSeek Harness chat area, with
-switchable sprite packs. Two packs ship in the box: **Clippy** (OpenClippy
-sprites) and **Doomguy** (DOOM II status-bar faces, meme faces included). The
-drag area is measured from the conversation column itself, so the companion
+switchable sprite packs. Three packs ship in the box: **Clippy** (OpenClippy
+sprites), **Doomguy** (DOOM II status-bar faces, meme faces included) and
+**Obabkov** (a pixel portrait of the UrFU rector with Novokoltsovo lines).
+The drag area is measured from the conversation column itself, so the companion
 stays out of the sidebar and the presented-files panel and follows layout
 changes (sidebar collapse, right panel, window resize, composer growth).
 

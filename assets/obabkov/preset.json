@@ -1,0 +1,343 @@
+{
+  "id": "obabkov",
+  "version": 1,
+  "sprite": "faces.png",
+  "manifest": "sprite-data.json",
+  "scale": 3,
+  "pixelated": true,
+  "greeting": "Wake",
+  "rest": "Idle",
+  "idle": [
+    "Idle",
+    "LookLeft",
+    "Idle",
+    "LookRight"
+  ],
+  "memeIdle": [
+    "Meme01",
+    "Meme02",
+    "Meme03",
+    "Meme04",
+    "Meme05",
+    "Meme06",
+    "Meme07",
+    "Meme08",
+    "Meme09",
+    "Meme10",
+    "Meme11",
+    "Meme12",
+    "Meme13",
+    "Meme14",
+    "Meme15",
+    "Meme16",
+    "Meme17",
+    "Meme18",
+    "Meme19",
+    "Meme20",
+    "Meme21",
+    "Meme22"
+  ],
+  "memeChance": 0.12,
+  "speech": [
+    {
+      "key": "obabkov.line1",
+      "anim": "Grin"
+    },
+    {
+      "key": "obabkov.line2",
+      "anim": "Idle"
+    },
+    {
+      "key": "obabkov.line3",
+      "anim": "Grin"
+    },
+    {
+      "key": "obabkov.line4",
+      "anim": "Angry"
+    },
+    {
+      "key": "obabkov.line5",
+      "anim": "Idle"
+    },
+    {
+      "key": "obabkov.line6",
+      "anim": "LookRight"
+    },
+    {
+      "key": "obabkov.line7",
+      "anim": "Grin"
+    },
+    {
+      "key": "obabkov.line8",
+      "anim": "Rage"
+    },
+    {
+      "key": "obabkov.line9",
+      "anim": "Pain"
+    },
+    {
+      "key": "obabkov.line10",
+      "anim": "Scream"
+    },
+    {
+      "key": "obabkov.line11",
+      "anim": "LookLeft"
+    },
+    {
+      "key": "obabkov.line12",
+      "anim": "Dead"
+    },
+    {
+      "key": "obabkov.meme29",
+      "anim": "Meme14"
+    },
+    {
+      "key": "obabkov.meme43",
+      "anim": "Meme09"
+    },
+    {
+      "key": "obabkov.meme7",
+      "anim": "Meme02"
+    },
+    {
+      "key": "obabkov.meme20",
+      "anim": "Meme15"
+    },
+    {
+      "key": "obabkov.meme21",
+      "anim": "Meme18"
+    },
+    {
+      "key": "obabkov.meme1",
+      "anim": "Meme04"
+    },
+    {
+      "key": "obabkov.meme3",
+      "anim": "Meme11"
+    },
+    {
+      "key": "obabkov.meme41",
+      "anim": "Meme03"
+    },
+    {
+      "key": "obabkov.meme14",
+      "anim": "Meme03"
+    },
+    {
+      "key": "obabkov.meme12",
+      "anim": "Meme22"
+    },
+    {
+      "key": "obabkov.meme48",
+      "anim": "Meme22"
+    },
+    {
+      "key": "obabkov.meme8",
+      "anim": "Meme09"
+    },
+    {
+      "key": "obabkov.meme13",
+      "anim": "Meme01"
+    },
+    {
+      "key": "obabkov.meme9",
+      "anim": "Meme14"
+    },
+    {
+      "key": "obabkov.meme46",
+      "anim": "Meme17"
+    },
+    {
+      "key": "obabkov.meme45",
+      "anim": "Meme14"
+    },
+    {
+      "key": "obabkov.meme15",
+      "anim": "Meme05"
+    },
+    {
+      "key": "obabkov.meme32",
+      "anim": "Meme19"
+    },
+    {
+      "key": "obabkov.meme31",
+      "anim": "Meme17"
+    },
+    {
+      "key": "obabkov.meme23",
+      "anim": "Meme02"
+    },
+    {
+      "key": "obabkov.meme40",
+      "anim": "Meme21"
+    },
+    {
+      "key": "obabkov.meme17",
+      "anim": "Meme08"
+    },
+    {
+      "key": "obabkov.meme24",
+      "anim": "Meme04"
+    },
+    {
+      "key": "obabkov.meme26",
+      "anim": "Meme09"
+    },
+    {
+      "key": "obabkov.meme2",
+      "anim": "Meme07"
+    },
+    {
+      "key": "obabkov.meme5",
+      "anim": "Meme16"
+    },
+    {
+      "key": "obabkov.meme42",
+      "anim": "Meme06"
+    },
+    {
+      "key": "obabkov.meme33",
+      "anim": "Meme20"
+    },
+    {
+      "key": "obabkov.meme18",
+      "anim": "Meme10"
+    },
+    {
+      "key": "obabkov.meme28",
+      "anim": "Meme13"
+    },
+    {
+      "key": "obabkov.meme30",
+      "anim": "Meme16"
+    },
+    {
+      "key": "obabkov.meme10",
+      "anim": "Meme17"
+    },
+    {
+      "key": "obabkov.meme38",
+      "anim": "Meme12"
+    },
+    {
+      "key": "obabkov.meme39",
+      "anim": "Meme16"
+    },
+    {
+      "key": "obabkov.meme4",
+      "anim": "Meme13"
+    },
+    {
+      "key": "obabkov.meme19",
+      "anim": "Meme12"
+    },
+    {
+      "key": "obabkov.meme11",
+      "anim": "Meme20"
+    },
+    {
+      "key": "obabkov.meme35",
+      "anim": "Meme01"
+    },
+    {
+      "key": "obabkov.meme25",
+      "anim": "Meme07"
+    },
+    {
+      "key": "obabkov.meme34",
+      "anim": "Meme22"
+    },
+    {
+      "key": "obabkov.meme44",
+      "anim": "Meme11"
+    },
+    {
+      "key": "obabkov.meme16",
+      "anim": "Meme06"
+    },
+    {
+      "key": "obabkov.meme22",
+      "anim": "Meme21"
+    },
+    {
+      "key": "obabkov.meme6",
+      "anim": "Meme19"
+    },
+    {
+      "key": "obabkov.meme47",
+      "anim": "Meme20"
+    },
+    {
+      "key": "obabkov.meme27",
+      "anim": "Meme11"
+    },
+    {
+      "key": "obabkov.meme36",
+      "anim": "Meme05"
+    },
+    {
+      "key": "obabkov.meme37",
+      "anim": "Meme08"
+    }
+  ],
+  "poke": [
+    {
+      "key": "obabkov.poke12",
+      "anim": "Angry"
+    },
+    {
+      "key": "obabkov.poke1",
+      "anim": "Angry"
+    },
+    {
+      "key": "obabkov.poke11",
+      "anim": "Grin"
+    },
+    {
+      "key": "obabkov.poke10",
+      "anim": "Scream"
+    },
+    {
+      "key": "obabkov.poke7",
+      "anim": "Grin"
+    },
+    {
+      "key": "obabkov.poke4",
+      "anim": "Angry"
+    },
+    {
+      "key": "obabkov.poke6",
+      "anim": "Angry"
+    },
+    {
+      "key": "obabkov.poke9",
+      "anim": "Scream"
+    },
+    {
+      "key": "obabkov.poke5",
+      "anim": "Grin"
+    },
+    {
+      "key": "obabkov.poke2",
+      "anim": "Scream"
+    },
+    {
+      "key": "obabkov.poke3",
+      "anim": "Grin"
+    },
+    {
+      "key": "obabkov.poke8",
+      "anim": "Angry"
+    }
+  ],
+  "pokeMad": {
+    "key": "obabkov.pokeMad",
+    "anim": "Rage"
+  },
+  "sleep": {
+    "anim": "Idle"
+  },
+  "wake": {
+    "anim": "Wake"
+  }
+}
